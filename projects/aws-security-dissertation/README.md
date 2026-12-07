@@ -1,7 +1,5 @@
 # Project: Evaluating Security Controls and Threat Mitigation Effectiveness in AWS Cloud Environment
 
-**Recorded status: Dissertation completed; practical test environment described**
-
 ## Overview
 
 This project evaluated AWS security controls and threat-mitigation effectiveness in a controlled cloud test environment. It examined identity permissions, audit visibility, configuration monitoring and security findings.
@@ -21,8 +19,6 @@ This project evaluated AWS security controls and threat-mitigation effectiveness
 - A privilege-escalation scenario.
 - A brute-force login scenario.
 
-GuardDuty was considered as a possible detection scenario, but the available project record does not confirm a completed GuardDuty deployment/test. It is therefore not listed as a service successfully implemented in the project.
-
 ## Skills and learning demonstrated
 
 - Understanding the relationship between IAM permissions and cloud security risk.
@@ -32,4 +28,4 @@ GuardDuty was considered as a possible detection scenario, but the available pro
 
 ## Scope and evidence
 
-This was an academic learning/test environment, not an enterprise security assessment. Add the dissertation abstract, methodology summary, redacted screenshots and results tables only where they are available and do not expose credentials, account identifiers or sensitive data.
+This was an academic learning/test environment, not an enterprise security assessment.
