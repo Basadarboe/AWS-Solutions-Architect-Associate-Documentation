@@ -36,7 +36,3 @@ For each topic, record:
 3. Why the closest alternative is unsuitable.
 4. Any operational, security, availability or cost trade-off.
 5. The source or lab used to verify the answer.
-
-## Update rule
-
-After completing a practical lab, update both the relevant service page and the learning tracker. After an exam assessment, update this file with the topic, score and specific misconceptions rather than recording only the overall score.
