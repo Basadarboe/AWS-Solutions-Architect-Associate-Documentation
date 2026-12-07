@@ -38,7 +38,7 @@ The EC2-to-RDS connection also required attention to VPC placement and Security 
 
 An earlier Amazon Linux installation script using `yum` did not work as expected. The setup was corrected using `dnf` and the appropriate service-management commands.
 
-## Architecture flow
+## Architecture flowchart
 
 ```mermaid
 flowchart TD
@@ -64,14 +64,3 @@ flowchart TD
 - RDS connectivity and WordPress database configuration.
 - S3 bucket security and workload access through IAM.
 - CloudFront integration with S3.
-
-## Scope
-
-This was a learning/test environment. The documentation records the components and configuration described during the project; it does not claim production-grade security review, measured availability or formal load testing.
-
-## Suggested evidence to add
-
-- Sanitised architecture diagram.
-- Screenshots of ALB target health and Auto Scaling Group desired/minimum/maximum capacity.
-- Redacted S3 bucket configuration screenshots.
-- A short test record showing instance replacement or health-check recovery.
