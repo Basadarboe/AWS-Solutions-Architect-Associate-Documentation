@@ -21,12 +21,6 @@ Configure and troubleshoot connectivity between an EC2-hosted application tier a
 - Investigated a failed MySQL connection and corrected the relevant network/security-group configuration.
 - Resolved confusion caused by selecting or comparing resources across different VPC environments.
 
-## Key lesson
+## Key lesson learnt
 
-When troubleshooting database connectivity, verify the VPC and subnet relationship first, then inspect routing and the database Security Group's inbound rule. The source should be the intended application Security Group where possible, rather than a broad public CIDR.
-
-## Further evidence to add
-
-- Sanitised VPC diagram showing subnet tiers and Availability Zones.
-- Redacted EC2 and RDS Security Group rule screenshots.
-- A concise connectivity test record that does not expose endpoint credentials or account identifiers.
+When troubleshooting database connectivity, verify the VPC and subnet relationship first, then inspect routing and the database security groups inbound rule. The source should be the intended application security group where possible, rather than a broad public CIDR.
