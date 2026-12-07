@@ -18,7 +18,6 @@ A structured record of my AWS Solutions Architect Associate (SAA-C03) learning, 
 .
 ├── README.md
 ├── LEARNING-TRACKER.md
-├── PUSH-TO-GITHUB.md
 ├── services/
 │   ├── compute/ec2/
 │   ├── networking/vpc/ and route-53/
