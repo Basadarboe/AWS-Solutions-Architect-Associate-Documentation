@@ -1,7 +1,5 @@
 # Analytics and caching: Redshift, ElastiCache and EMR
 
-**Recorded status: Studied / revised; practical deployments not confirmed**
-
 ## Services covered
 
 - **Amazon Redshift** — managed data warehouse for analytical SQL workloads.
