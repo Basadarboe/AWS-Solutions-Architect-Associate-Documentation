@@ -24,10 +24,3 @@ An older installation script using `yum` did not work as expected on the Amazon 
 ## Architecture context
 
 EC2 formed the application compute layer in the fault-tolerant WordPress project. The instances were registered behind an Application Load Balancer and managed by an Auto Scaling Group.
-
-## Further practice
-
-- Compare general purpose, compute optimised, memory optimised and storage optimised families.
-- Practise placement groups, purchase options and instance status checks.
-- Deepen understanding of launch templates, instance refresh and lifecycle hooks.
-- Record a repeatable build script and sanitised architecture diagram.
